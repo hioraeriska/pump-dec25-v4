@@ -1,5 +1,7 @@
 // Flow-press pump replay bot: hello, batch, orders and slot are the whole world here.
 // Deterministic: decisions use only slot, events, marks and fills from each batch.
+// Dip-ladder adds press a proven coin on a shallow pullback while net flow
+// stays positive; harvest, stop, trail and time exits bound every position.
 import { runBot } from './vendor/makefun-bot.ts';
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
 
